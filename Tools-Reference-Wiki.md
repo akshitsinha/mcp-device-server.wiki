@@ -557,27 +557,6 @@ Stops the current background screen recording.
 
 ---
 
-## Error Handling
-
-All tools return consistent error responses when something goes wrong:
-
-```json
-{
-  "success": false,
-  "error": "Detailed error message with troubleshooting information"
-}
-```
-
-### Common Error Types
-
-1. **Permission Errors**: Usually require system permissions for camera, microphone, or screen recording
-2. **Device Not Found**: Device ID doesn't exist or device is disconnected
-3. **File Errors**: Invalid paths, permission denied, or disk space issues
-4. **Format Errors**: Unsupported file formats or invalid parameters
-5. **Resource Busy**: Device already in use by another application
-
----
-
 ## Platform Considerations
 
 ### macOS
